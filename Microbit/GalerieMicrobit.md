@@ -1,14 +1,13 @@
-# 🎨 Galerie studentských prací - 2. ročník
+# 🎨 Galerie studentských prací - Micro:bit
 
-Tento repozitář obsahuje galerii obrázků vytvořených studenty.
-Každý student má vlastní sekci se svým jménem, odkazem na GitHub
-a náhledy obrázků uložených ve složce `images/`.
+Tento repozitář obsahuje odkazy na sdílené projekty pro Makecode Microbit.
+Každý student má vlastní sekci se svým jménem, odkazem na GitHub.
 
-Hlasování o studentech ohodnocených 1-2: <a href = "https://www.menti.com/algxctsvob1v" target ="_blank">Mentimeter</a>
 
-Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/drive/1IX0X1sry5NnNvipQ6ETWMmxATD_Ig9pm?usp=sharing" target="_blank">ColabTurtleIntro.ipynb</a>
+Pro inspiraci se koukněte na soubor <a href=" " target="_blank">Tetris</a>
 
 **Rychlá navigace:**  
+[Andrieenko](#evelina-andrieenko)
 [Balanets](#anastasiia-balanets) ·
 [Bartuněk](#michael-bartuněk) ·
 [Borovička](#ondřej-borovička) ·
@@ -39,9 +38,10 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 [Škarvan](#petr-škarvan) ·
 [Štěpán](#tomáš-štěpán) ·
 [Viták](#jáchym-viták) ·
-[Voráčová](#šárka-voráčová)
 
 ---
+## Evelina Andrieenko
+https://
 
 ## Anastasiia Balanets
 🔗 https://gist.github.com/qqqwwwaaarr/8836721a765b9ab68eea0549dbb75a66
@@ -119,11 +119,7 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 
 ## Lukáš Jiránek
 🔗 https://github.com/MentysTV/Jir-nek-Luk-
-<img width="512" height="387" alt="negr" src="https://github.com/user-attachments/assets/dcfeaa55-0962-4180-aeab-de5ac731b737" />
-<img width="1024" height="774" alt="mapy" src="https://github.com/user-attachments/assets/0532a91f-e81e-4772-ac18-106d63e6831d" />
 
-
-![Obrázek 1](images/jiranek/obrazek1.png)
 
 2
 ---
@@ -241,7 +237,6 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 ## Petr Škarvan
 🔗 https://github.com/Petr-Skarvan/skarvan.py
 
-![Obrázek 1](images/skarvan/obrazek1.png)
 
 1
 ---
@@ -256,7 +251,6 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 ## Jakub Suchánsky
 🔗 https://github.com/jakubsuchansky/Suchansky
 
-![Obrázek 1](https://github.com/jakubsuchansky/Suchansky/blob/main/Turtle.png)
 
 ---
 
@@ -265,7 +259,6 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 
 ![Obrázek 3](images/sunkovsky/obrazek3.png)
 
-1
 ---
 
 ## Jáchym Viták
@@ -276,12 +269,3 @@ Pro inspiraci se koukněte na soubor <a href="https://colab.research.google.com/
 1-2
 ---
 
-## Šárka Voráčová
-🔗 https://github.com/SarkaVoracova/Prog2
-
-![Obrázek 1](images/voracova/obrazek1.png)
-
----
-
-🗳️ **Hlasování:**  
-Použijte reakce (👍 ❤️ 🚀) u obrázků nebo v sekci *Discussions*.
