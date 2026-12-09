@@ -1,0 +1,249 @@
+# Databáze otázek pro testovací aplikaci - Téma: GitHub - základní pojmy (22 otázek)
+# Zdroj: Slovníček základních pojmů GitHubu (práce s MakeCode), rozšířený o další pojmy
+# Pozn.: Každá otázka má právě jednu správnou odpověď.
+# Slovníček:
+#   Git            Program pro správu verzí, který si pamatuje historii změn v souborech
+#   GitHub         Webová služba, kde se ukládají a sdílejí Git repozitáře
+#   Repozitář      Složka projektu na GitHubu i s celou historií
+#   Commit         Uložená verze programu se zprávou, co se změnilo
+#   Push           Odeslání commitů z MakeCode na GitHub
+#   Pull           Stažení nových změn z GitHubu do MakeCode
+#   Clone          Stažení kopie repozitáře k sobě do počítače
+#   Fork           Vlastní kopie cizího repozitáře na tvém účtu
+#   Větev (branch) Samostatná linie vývoje, ve které lze zkoušet změny bez zásahu do hlavní verze
+#   main           Hlavní (výchozí) větev repozitáře
+#   Merge          Sloučení změn z jedné větve do druhé
+#   Konflikt       Situace, kdy Git neumí změny sloučit sám, protože se změnilo totéž místo
+#   Pull request   Návrh změny, kterou vlastník přijme, nebo odmítne
+#   Issue          Hlášení chyby, nápad nebo úkol k projektu
+#   Diff           Zobrazení rozdílů mezi dvěma verzemi (přidané a odebrané řádky)
+#   README         Soubor s popisem projektu, zobrazí se na hlavní stránce repozitáře
+#   Licence        Pravidla, co smějí ostatní s tvým kódem dělat
+#   Release        Pojmenovaná hotová verze, například v1.0.0
+#   Veřejný/soukromý repozitář   Veřejný vidí kdokoli, soukromý jen vlastník a pozvaní spolupracovníci
+# Formát:
+# [OBTIZNOST: lehká | střední | těžká]
+# [Q] Text otázky
+# [x] Správná odpověď
+# [0] Špatná odpověď
+# [VYSVETLENI] Vysvětlení správné odpovědi
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co je repozitář?
+[0] Jeden soubor s programem uložený v počítači.
+[x] Složka projektu na GitHubu i s celou historií změn.
+[0] Uživatelský účet na GitHubu.
+[0] Záloha programu na flash disku.
+[VYSVETLENI] Repozitář obsahuje všechny soubory projektu a navíc celou historii jejich změn. Díky tomu se lze kdykoli podívat nebo vrátit ke starší verzi.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co je commit?
+[0] Odeslání programu učiteli.
+[0] Smazání staré verze programu.
+[0] Kopie cizího repozitáře.
+[x] Uložená verze programu se zprávou, co se změnilo.
+[VYSVETLENI] Commit je „snímek“ projektu v určitém okamžiku. Ke každému commitu patří krátká zpráva, aby bylo i později jasné, co se v něm změnilo.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co znamená push?
+[x] Odeslání commitů z MakeCode na GitHub.
+[0] Stažení nových změn z GitHubu do MakeCode.
+[0] Vytvoření nového repozitáře.
+[0] Smazání posledního commitu.
+[VYSVETLENI] Push („zatlačit“) posílá tvoje uložené změny ven, na GitHub. Opačný směr, tedy stažení změn z GitHubu k sobě, je pull.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co znamená pull?
+[0] Odeslání commitů na GitHub.
+[0] Návrh změny do cizího projektu.
+[x] Stažení nových změn z GitHubu do MakeCode.
+[0] Vytvoření vlastní kopie cizího repozitáře.
+[VYSVETLENI] Pull („zatáhnout“) stáhne změny, které mezitím na GitHubu přibyly, například od spolužáka. Odesílání změn na GitHub je push.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Jaký je rozdíl mezi Gitem a GitHubem?
+[0] Žádný, jsou to dva názvy pro totéž.
+[0] Git je webová stránka, GitHub je program v počítači.
+[0] GitHub je novější verze Gitu.
+[x] Git je program pro správu verzí, GitHub je webová služba, kde se Git repozitáře ukládají a sdílejí.
+[VYSVETLENI] Git sleduje změny v souborech a funguje i bez internetu. GitHub je jedna z webových služeb, které Git repozitáře uchovávají online a přidávají k nim spolupráci (issues, pull requesty, releasy).
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co je fork?
+[0] Návrh změny do cizího projektu.
+[x] Vlastní kopie cizího repozitáře na tvém účtu.
+[0] Hlavní větev repozitáře.
+[0] Pojmenovaná hotová verze projektu.
+[VYSVETLENI] Fork vytvoří na tvém GitHub účtu kopii cizího repozitáře. V ní můžeš libovolně upravovat a původní projekt se tím nezmění.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] K čemu slouží soubor README?
+[0] Obsahuje hesla k repozitáři.
+[0] Ukládá historii všech commitů.
+[x] Popisuje projekt a zobrazí se na hlavní stránce repozitáře.
+[0] Určuje, kdo smí do repozitáře zapisovat.
+[VYSVETLENI] README (obvykle README.md) je první, co návštěvník repozitáře uvidí. Píše se do něj, co projekt dělá a jak ho použít. Historii ukládá Git sám a přístup se nastavuje v nastavení repozitáře.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Co je issue?
+[0] Chyba, kterou GitHub automaticky opraví.
+[0] Nový commit v repozitáři.
+[0] Kopie repozitáře na jiném účtu.
+[x] Hlášení chyby, nápad nebo úkol zapsaný k projektu.
+[VYSVETLENI] Issue je jako lístek na nástěnce projektu: kdokoli do něj může popsat chybu nebo nápad a ostatní ho mohou komentovat. Samo o sobě nic v kódu nemění.
+
+---
+
+[OBTIZNOST: lehká]
+[Q] Kdo uvidí soukromý (private) repozitář?
+[0] Kdokoli na internetu.
+[x] Jen vlastník a lidé, které pozve ke spolupráci.
+[0] Jen zaměstnanci GitHubu.
+[0] Všichni uživatelé přihlášení na GitHubu.
+[VYSVETLENI] Soukromý repozitář je skrytý před ostatními, přístup k němu mají jen vlastník a pozvaní spolupracovníci. Veřejný (public) repozitář může prohlížet kdokoli.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Co je pull request?
+[0] Žádost o stažení repozitáře do počítače.
+[0] Automatické stažení změn z GitHubu do MakeCode.
+[x] Návrh změny, kterou vlastník repozitáře přijme, nebo odmítne.
+[0] Žádost o vytvoření nového účtu.
+[VYSVETLENI] Pull requestem žádáš vlastníka, aby si tvoje změny „vtáhl“ do svého projektu. Vlastník je může prohlédnout, okomentovat a pak sloučit (merge), nebo zamítnout. Název je matoucí, s příkazem pull nemá přímo nic společného.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Co je release?
+[0] Každý jednotlivý commit.
+[0] Smazání repozitáře.
+[0] Kopie repozitáře na jiném účtu.
+[x] Pojmenovaná hotová verze projektu, například v1.0.0.
+[VYSVETLENI] Release označuje verzi, kterou autor považuje za hotovou a připravenou k použití. Commitů může být mezi dvěma releasy desítky, release je jen ta vybraná, pojmenovaná verze.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Co je větev (branch)?
+[x] Samostatná linie vývoje, ve které lze zkoušet změny bez zásahu do hlavní verze.
+[0] Složka v repozitáři, do které se ukládají obrázky.
+[0] Seznam všech uživatelů repozitáře.
+[0] Záloha repozitáře na jiném serveru.
+[VYSVETLENI] Ve větvi můžeš bezpečně zkoušet nové věci. Když se změny osvědčí, sloučí se (merge) do hlavní větve, obvykle pojmenované main. Když ne, větev se zahodí a hlavní verze zůstane nepoškozená.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Co znamená merge?
+[0] Smazání větve.
+[x] Sloučení změn z jedné větve do druhé.
+[0] Rozdělení repozitáře na dva.
+[0] Odeslání commitů na GitHub.
+[VYSVETLENI] Merge spojí práci ze dvou větví dohromady, například změny z vedlejší větve se dostanou do main. Merge proběhne i při přijetí pull requestu.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Jaký je rozdíl mezi fork a clone?
+[0] Žádný, oba vytvoří kopii na GitHubu.
+[0] Fork stáhne kopii do počítače, clone vytvoří kopii na GitHubu.
+[x] Fork vytvoří kopii repozitáře na tvém GitHub účtu, clone stáhne kopii k tobě do počítače.
+[0] Fork funguje jen u soukromých repozitářů, clone jen u veřejných.
+[VYSVETLENI] Fork zůstává na GitHubu, jen pod tvým jménem. Clone si repozitář (třeba i ten forknutý) stáhne do počítače, abys v něm mohl pracovat.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Co ukazuje diff?
+[0] Seznam všech uživatelů repozitáře.
+[0] Počet commitů v repozitáři.
+[0] Velikost repozitáře v megabajtech.
+[x] Rozdíly mezi dvěma verzemi, tedy přidané a odebrané řádky.
+[VYSVETLENI] Diff porovná dvě verze a zvýrazní, co přibylo (obvykle zeleně) a co ubylo (červeně). Hodí se při kontrole commitu nebo pull requestu.
+
+---
+
+[OBTIZNOST: střední]
+[Q] Která zpráva ke commitu je nejlepší?
+[0] „oprava“
+[0] „asdf“
+[x] „Opraveno počítání skóre po sebrání hvězdy“
+[0] „změny 3“
+[VYSVETLENI] Zpráva má i po měsících jasně říct, co se v commitu změnilo. Obecná slova jako „oprava“ nebo „změny“ to neřeknou, takže se v historii nedá nic dohledat.
+
+---
+
+[OBTIZNOST: střední]
+[Q] K čemu slouží licence v repozitáři?
+[0] Určuje, kolik commitů lze udělat.
+[x] Říká, co smějí ostatní s tvým kódem dělat (používat, upravovat, šířit).
+[0] Je to poplatek za používání GitHubu.
+[0] Chrání repozitář heslem.
+[VYSVETLENI] I veřejný kód bez licence ostatní formálně nesmějí přebírat. Licence (například MIT) výslovně dovolí kód používat a upravovat a stanoví podmínky, třeba uvést autora.
+
+---
+
+[OBTIZNOST: těžká]
+[Q] Spolužák poslal na GitHub nové změny do vašeho společného projektu. Co musíš udělat jako první, abys je měl i ve svém MakeCode?
+[0] Push
+[x] Pull
+[0] Fork
+[0] Release
+[VYSVETLENI] Změny jsou na GitHubu a ty je potřebuješ stáhnout k sobě, tedy pull. Push by naopak odeslal tvoje změny na GitHub. Je dobré dělat pull před začátkem práce, aby nevznikaly konflikty.
+
+---
+
+[OBTIZNOST: těžká]
+[Q] Chceš vylepšit cizí projekt, do kterého nemáš právo zapisovat. Jaký je správný postup?
+[0] Udělat push přímo do cizího repozitáře.
+[0] Založit issue a do něj vložit celý program.
+[x] Udělat fork, změny commitnout do své kopie a poslat pull request.
+[0] Udělat release ve svém účtu a autor si ho stáhne.
+[VYSVETLENI] Do cizího repozitáře bez oprávnění push neprojde. Fork ti dá vlastní kopii, kde můžeš commitovat, a pull requestem pak autorovi nabídneš své změny. Autor rozhodne, zda je přijme.
+
+---
+
+[OBTIZNOST: těžká]
+[Q] Kdy vznikne konflikt při slučování (merge)?
+[0] Kdykoli dva lidé pracují ve stejném repozitáři.
+[0] Když má repozitář více než jednu větev.
+[x] Když dvě verze změnily stejné místo v tomtéž souboru a Git neví, kterou změnu použít.
+[0] Když se commit odešle bez zprávy.
+[VYSVETLENI] Změny v různých souborech nebo na různých místech Git sloučí sám. Konflikt vznikne, jen když se obě verze liší na stejném místě. Pak musí člověk rozhodnout, která změna platí.
+
+---
+
+[OBTIZNOST: těžká]
+[Q] Projekt má release v1.0.0. Opravíš v něm drobnou chybu a nic jiného neměníš. Jaké číslo by měl mít další release podle běžných pravidel číslování?
+[0] v2.0.0
+[0] v1.1.0
+[x] v1.0.1
+[0] v1.0.0.1
+[VYSVETLENI] Číslo verze má tvar HLAVNÍ.VEDLEJŠÍ.OPRAVA. Oprava chyby zvýší poslední číslo. Nová funkce by zvýšila prostřední (v1.1.0) a velká změna, která mění způsob používání, první číslo (v2.0.0).
+
+---
+
+[OBTIZNOST: těžká]
+[Q] V programu se objevila chyba, která včera ještě nebyla. Proč ti v tu chvíli pomůže historie commitů?
+[0] GitHub v ní chybu automaticky označí a opraví.
+[x] Můžeš porovnat včerejší a dnešní verzi a vrátit se k té funkční.
+[0] Historie commitů obsahuje návod na opravu všech chyb.
+[0] Nepomůže, historie slouží jen jako záloha pro učitele.
+[VYSVETLENI] Každý commit je uložená verze. Pomocí diffu zjistíš, co se od včerejška změnilo, a když je potřeba, můžeš se vrátit ke starší funkční verzi. Sám GitHub chyby neopravuje.
