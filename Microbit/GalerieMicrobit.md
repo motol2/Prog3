@@ -170,9 +170,12 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 
 ## Hynek Mayrhofer
 Cesta do vesmíru
+
 🔗 https://github.com/hynekmayrhofer1/microbit-hra
 https://makecode.microbit.org/S63336-68810-82063-52008
+
 Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím větší skór tím těší.
+
 1
 ---
 
