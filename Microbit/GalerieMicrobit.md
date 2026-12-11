@@ -84,7 +84,8 @@ https://github.com/xandrevochk4
 ---
 
 ## Tomáš Filip
-🔗 https://github.com/tomasfilip2009-ship-it/Tom-Filip
+🔗  https://makecode.microbit.org/S60943-37664-09885-20082
+https://github.com/tomasfilip2009-ship-it/microbit
 
 ![Obrázek 1](images/filip/obrazek1.png)
 1-2
