@@ -170,7 +170,7 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 ---
 
 ## Hynek Mayrhofer
-🔗 https://github.com/hynekmayrhofer1/Hynek-Mayrhofer
+🔗 https://github.com/hynekmayrhofer1/mocrobit-hra
 https://makecode.microbit.org/S63336-68810-82063-52008
 ![Obrázek 1](images/mayrhofer/image.png)
 
