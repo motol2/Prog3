@@ -145,6 +145,7 @@ https://github.com/xandrevochk4
 ## Karyna Kryvka
 🔗 https://github.com/moonlight-898/Karina
 https://github.com/moonlight-898/vanoce
+https://makecode.microbit.org/S44586-56803-09518-27960
 ![Obrázek 1](images/kryvka/obrazek1.png)
 
 ---
