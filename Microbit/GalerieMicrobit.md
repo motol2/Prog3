@@ -286,9 +286,13 @@ Astro Defender je arkádová vesmírná střílečka pro BBC micro:bit, ve kter�
 ---
 
 ## Tomáš Štěpán
-🔗 https://github.com/Tomas120cz/Stepan
+## Tomáš Štěpán
+🔗 https://github.com/Tomas120cz/nevim
+🔗 https://makecode.microbit.org/S80200-43364-72715-80473
 
-![Obrázek 1](images/stepan/obrazek1.png)
+<h1>Meteor Dodge Arcade</h1>
+
+Jde o retro arkádovou hru pro micro:bit, ve které ovládáš vesmírnou raketu tlačítky A a B a proplétáš se mezi vlnami padajících meteoritů se zvyšující se rychlostí. Kromě uhýbání můžeš jednou za čtyři sekundy vystřelit laser (stiskem A+B) pro zničení překážek a zisk bonusových bodů. Hra má systém tří životů, zvukové efekty a obsahuje dva skryté milníky při dosažení 350 000 a 500 000 bodů, které odemknou speciální animace na displeji.
 
 ---
 
