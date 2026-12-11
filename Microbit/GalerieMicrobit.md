@@ -169,7 +169,7 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 ---
 
 ## Hynek Mayrhofer
-Cesta do vesmíru
+**Cesta do vesmíru**
 
 🔗 https://github.com/hynekmayrhofer1/microbit-hra
 https://makecode.microbit.org/S63336-68810-82063-52008
