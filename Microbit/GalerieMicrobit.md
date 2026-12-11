@@ -3,8 +3,7 @@
 Tento repozitář obsahuje odkazy na sdílené projekty pro Makecode Microbit.
 Každý student má vlastní sekci se svým jménem, odkazem na GitHub.
 
-
-Pro inspiraci se koukněte na soubor <a href=" " target="_blank">Tetris</a>
+Pro inspiraci se koukněte na soubor <a href="https://makecode.microbit.org/S03707-22919-43680-69912" target="_blank">Intro</a>
 
 **Rychlá navigace:**  
 [Andriienko](#evelina-andriienko)
