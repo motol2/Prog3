@@ -217,9 +217,12 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 ---
 
 ## Vincent Procházka
-🔗 https://github.com/VincentProchazka/Vincent-Prochazka
-
-![Obrázek 1](images/prochazka/obrazek1.png)
+<h1>Tower Stacker</h1>
+🔗 [https://github.com/VincentProchazka/Vincent-Prochazka](https://github.com/VincentProchazka/mc)
+🔗 [https://github.com/VincentProchazka/Vincent-Prochazka](https://makecode.microbit.org/S32379-76719-24210-71941)
+<p>
+ Kód vytváří postřehovou hru Stacker pro micro:bit, ve které mačkáním tlačítka A zastavuješ pohybující se světelné bloky a stavíš z nich věž směrem vzhůru, přičemž přečnívající části se vždy oříznou. Každých pět úspěšně postavených pater představuje jeden splněný level, po kterém se hra zrychlí a začneš stavět další věž v následující úrovni. Když blok mineš a hra skončí, displej postupně po jedné pomalu blikající číslici zobrazí číslo levelu, ve kterém jsi skončil, a nejvyšší dosažený výsledek si pak můžeš kdykoliv vyvolat tlačítkem B.
+</p>
 
 ---
 
