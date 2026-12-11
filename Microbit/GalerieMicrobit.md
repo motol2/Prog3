@@ -7,7 +7,7 @@ Každý student má vlastní sekci se svým jménem, odkazem na GitHub.
 Pro inspiraci se koukněte na soubor <a href=" " target="_blank">Tetris</a>
 
 **Rychlá navigace:**  
-[Andrieenko](#evelina-andrieenko)
+[Andriienko](#evelina-andriienko)
 [Balanets](#anastasiia-balanets) ·
 [Bartuněk](#michael-bartuněk) ·
 [Borovička](#ondřej-borovička) ·
@@ -40,8 +40,10 @@ Pro inspiraci se koukněte na soubor <a href=" " target="_blank">Tetris</a>
 [Viták](#jáchym-viták) ·
 
 ---
-## Evelina Andrieenko
-https://
+## Evelina Andriienko
+https://github.com/xandrevochk4/smiley-microbit
+
+![Obrázek 1]( ... )
 
 ## Anastasiia Balanets
 🔗 https://gist.github.com/qqqwwwaaarr/8836721a765b9ab68eea0549dbb75a66
