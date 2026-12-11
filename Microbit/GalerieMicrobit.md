@@ -41,7 +41,7 @@ Pro inspiraci se koukněte na soubor <a href=" " target="_blank">Tetris</a>
 
 ---
 ## Evelina Andriienko
-https://github.com/xandrevochk4/smiley-microbit
+https://github.com/xandrevochk4
 
 ![Obrázek 1]( ... )
 
