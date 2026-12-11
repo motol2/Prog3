@@ -161,11 +161,35 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 ---
 
 ## Mykola Mandziuk
-🔗 https://github.com/pepsikolya/stocks
+🔗 https://github.com/pepsikolya/ggfrkneasy 
+🔗 https://makecode.microbit.org/_hCbTkwEReH3v
+# micro:bit hry a meme písničky
 
-![Obrázek 1](images/mandziuk/obrazek1.png)
+Projekt pro BBC micro:bit v MakeCode Pythonu. Obsahuje 4 režimy (2 hry + 2 světelné efekty) a 4 meme písničky s vlastní 5×5 animací.
 
-1
+## Režimy (přepínání tlačítkem A)
+
+1. **Chytání vajíček** – nakláněním posouváš košík dole a chytáš padající vajíčka. Každých 5 sekund se zrychlují. Tlačítko B ukáže skóre.
+2. **Oheň** – plápolající oheň, nakláněním do něj foukáš vítr. Tlačítko B nebo zatřesení přidá jiskry.
+3. **Had (Snake)** – nakláněním sbíráš blikající jablka a roste ti ocas. Tlačítko B ukáže skóre.
+4. **Polární záře** – světelné vlny, nakláněním měníš směr a rychlost. Tlačítko B nebo zatřesení spustí záblesk.
+
+## Písničky s animací
+
+| Ovládání | Písnička | Animace |
+| --- | --- | --- |
+| **Pin 0** | Shooting Stars (Bag Raiders) | Padající hvězdy a rotující postavička |
+| **Pin 1** | Megalovania | Lebka s blikajícím okem |
+| **Pin 2** | Never Gonna Give You Up | Tancující postavička |
+| **A + B** | Bad Apple!! | Černobílé siluety |
+
+*Na reálném micro:bitu se piny 0, 1 a 2 spouští dotykem (jednou rukou drž GND a druhou se dotkni pinu). Tlačítko **B** přehrávání kdykoliv zastaví.*
+
+## Jak to spustit
+
+1. Otevři [MakeCode pro micro:bit](https://makecode.microbit.org/).
+2. Vytvoř nový projekt a nahoře přepni z **Bloky** na **Python**.
+3. Vlož kód ze souboru projektu a nahraj ho na micro:bit (nebo vyzkoušej v simulátoru).
 ---
 
 ## Hynek Mayrhofer
