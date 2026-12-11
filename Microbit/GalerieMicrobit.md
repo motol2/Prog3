@@ -62,8 +62,8 @@ https://github.com/xandrevochk4
 ## Ondřej Borovička
 🔗 https://github.com/dedeczech/Borovicka
 
+https://github.com/dedeczech/Mix-ruzne
 https://makecode.microbit.org/S10648-04239-14921-35211
-![Obrázek 1](images/borovicka/zelvigrafika.jpg)
 
 1-2
 ---
