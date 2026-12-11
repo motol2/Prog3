@@ -231,9 +231,11 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 ---
 
 ## Dominik Pavelka
-🔗 https://github.com/dominikpavelka1515/Dominik-Pavelka/tree/main
+<h1>Vesmírný obránce (Space Defender)</h1>
+🔗 https://github.com/dominikpavelka1515/flashing-heart
+🔗 https://makecode.microbit.org/S31714-68916-86457-88448
 
-![Obrázek 1](images/pavelka/obrazek1.png)
+<p>Vesmírný obránce je arkádová střílečka pro micro:bit, ve které nakláněním desky ovládáš raketu na spodním okraji LED displeje a tlačítky A nebo B sestřeluješ padající nepřátele. Během hraní se hra postupně zrychluje a doprovázejí ji zvukové efekty i krátké melodie při zásahu či dosažení desítkových milníků. Máš celkem tři životy a po skončení hry se ti na mřížce vykreslí přesný počet sestřelených cílů, přičemž při překonání hranice 99 bodů získáš vítěznou trofej.</p>
 
 1-2
 ---
