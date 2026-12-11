@@ -178,11 +178,11 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 ---
 
 ## Marek Miláček
-🔗 https://github.com/marek-milacek/MMilacek
+🔗 https://makecode.microbit.org/S75869-65916-19453-23618
+🔗 https://github.com/marek-milacek/projekt-microbit
+Hra začíná odpočtem **3, 2, 1** s úvodní melodií, po kterém hráč na spodním řádku tlačítky **A** a **B** chytá padající body a s rostoucím skóre se hra zrychluje a přidává další objekty s rozestupem. Za každý nechycený bod ztrácí život a bez vypisování skóre končí hru až po třetím minutí. Po třetí chybě zahraje smuteční melodii, ukáže lebku, spustí odpočet **3, 2, 1** a automaticky začne nové kolo.
 
-![Obrázek 1](images/milacek/obrazek1.png)
-
-2
+1
 ---
 
 ## Mark Nahornyi
