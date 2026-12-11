@@ -114,7 +114,7 @@ https://github.com/xandrevochk4
 ## Tomáš Jandák
 🔗 https://github.com/Tjandak/Jandak
 
-![Obrázek 1](images/jandak/obrazek1.png)
+
 
 1
 ---
