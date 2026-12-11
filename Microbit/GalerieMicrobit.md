@@ -235,7 +235,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 **Astro defender**
 
 🔗 https://github.com/MarekRehak/vltava
-🔗 https://makecode.microbit.org/S80701-65921-33600-23026
+🔗 
 Astro Defender je arkádová vesmírná střílečka pro BBC micro:bit, ve které sestřeluješ padající meteory a se stoupajícím skóre hra postupně zrychluje. Loď ovládáš nakláněním microbitu do stran, tlačítkem A střílíš (nebo restartuješ hru), tlačítkem B či zatřesením odpálíš nabitou EMP vlnu která zničí všechny blocky které jsou zrovna na obrazovce a stiskem A+B zobrazíš zbývající životy čímž na pár sekund zastavíš hru. Po skončení hry kdy ti dojdou životy se ukáže vaše skóre, hru znovu zapnete tlačítkem A. )
 
 1
