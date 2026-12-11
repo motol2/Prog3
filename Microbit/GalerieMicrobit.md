@@ -239,7 +239,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 ---
 
 ## Antonín Povolný
-🔗 https://github.com/TondaPovolny/Povolny
+🔗 https://github.com/TondaPovolny/jump-king https://makecode.microbit.org/S39473-64885-06373-29020
 
 ![Obrázek 1](images/povolny/obrazek1.png)
 
