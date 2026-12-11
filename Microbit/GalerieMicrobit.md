@@ -114,7 +114,7 @@ https://github.com/tomasfilip2009-ship-it/microbit
 ---
 
 ## Tomáš Jandák
-🔗 https://github.com/Tjandak/Jandak/edit/main/Melodie_microbit.py
+🔗 https://github.com/Tjandak/Jandak/blob/main/Melodie_microbit.py
 🔗 https://makecode.microbit.org/S19722-89651-44211-20595
 
 
