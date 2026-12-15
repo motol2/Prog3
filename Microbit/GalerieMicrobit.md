@@ -73,14 +73,14 @@ https://makecode.microbit.org/S10648-04239-14921-35211
 
 ![Obrázek 1](https://brozovec.eu/video_test_gradiant.mp4)
 
-1
+
 ---
 
 ## Vitalii Fenynets
 🔗 https://github.com/Ekzarmfs/Fenynets.git
 
 ![Obrázek 1](images/fenynets/obrazek1.png)
- 1-2
+ 
 ---
 
 ## Tomáš Filip
@@ -88,28 +88,28 @@ https://makecode.microbit.org/S10648-04239-14921-35211
 https://github.com/tomasfilip2009-ship-it/microbit
 
 ![Obrázek 1](images/filip/obrazek1.png)
-1-2
+
 ---
 
 ## Vojtěch Garčic
 🔗 https://github.com/JouJoumanCZ/skola
 
 ![Obrázek 1](images/garcic/obrazek1.png)
-1
+
 ---
 
 ## Daniel Horáček
 🔗 https://github.com/Dndskid/Horacek
 
 ![Obrázek 1](images/horacek/obrazek1.png)
-1
+
 ---
 
 ## Michal Hron
 🔗 https://github.com/michal670/Hron---repozit-
 
 ![Obrázek 1](images/hron/Obrázek1.png)
-1-2
+
 ---
 
 ## Tomáš Jandák
@@ -118,14 +118,14 @@ https://github.com/tomasfilip2009-ship-it/microbit
 
 
 
-1
+
 ---
 
 ## Lukáš Jiránek
 🔗 https://github.com/MentysTV/Jir-nek-Luk-
 
 
-2
+
 ---
 
 ## Maksym Kravets
@@ -157,7 +157,7 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 
 ![Obrázek 1](images/kubala/obrazek1.png)
 
-1
+
 ---
 
 ## Mykola Mandziuk
@@ -201,16 +201,16 @@ https://makecode.microbit.org/S63336-68810-82063-52008
 
 Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím větší skór tím těší.
 
-1
 ---
 
 ## Marek Miláček
-<h1>Bit Catcher</h1>
+<h3>Bit Catcher</h3>
 🔗 https://makecode.microbit.org/S75869-65916-19453-23618
-🔗 https://github.com/marek-milacek/projekt-microbit
-<p>Hra začíná odpočtem **3, 2, 1** s úvodní melodií, po kterém hráč na spodním řádku tlačítky **A** a **B** chytá padající body a s rostoucím skóre se hra zrychluje a přidává další objekty s rozestupem. Za každý nechycený bod ztrácí život a bez vypisování skóre končí hru až po třetím minutí. Po třetí chybě zahraje smuteční melodii, ukáže lebku, spustí odpočet **3, 2, 1** a automaticky začne nové kolo.</p>
 
-1
+🔗 https://github.com/marek-milacek/projekt-microbit
+
+Hra začíná odpočtem *3, 2, 1* s úvodní melodií, po kterém hráč na spodním řádku tlačítky `A` a `B` chytá padající body a s rostoucím skóre se hra zrychluje a přidává další objekty s rozestupem. Za každý nechycený bod ztrácí život a bez vypisování skóre končí hru až po třetím minutí. Po třetí chybě zahraje smuteční melodii, ukáže lebku, spustí odpočet *3, 2, 1* a automaticky začne nové kolo.
+
 ---
 
 ## Mark Nahornyi
@@ -218,7 +218,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 
 ![Obrázek 1](images/nahornyi/obrazek1.png)
 
-1
+
 ---
 
 ## Pavel Kubát
@@ -227,7 +227,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 ![Obrázek 1](images/kubat/obrazek1.png)
 ![Obrázek 2](images/kubat/obrázek2.png)
 
-1
+
 ---
 
 ## Dominik Pavelka
@@ -237,7 +237,6 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 
 <p>Vesmírný obránce je arkádová střílečka pro micro:bit, ve které nakláněním desky ovládáš raketu na spodním okraji LED displeje a tlačítky A nebo B sestřeluješ padající nepřátele. Během hraní se hra postupně zrychluje a doprovázejí ji zvukové efekty i krátké melodie při zásahu či dosažení desítkových milníků. Máš celkem tři životy a po skončení hry se ti na mřížce vykreslí přesný počet sestřelených cílů, přičemž při překonání hranice 99 bodů získáš vítěznou trofej.</p>
 
-1-2
 ---
 
 ## Antonín Povolný
@@ -268,7 +267,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 Astro Defender je arkádová vesmírná střílečka pro BBC micro:bit, ve které sestřeluješ padající meteory a se stoupajícím skóre hra postupně zrychluje. Loď ovládáš nakláněním microbitu do stran, tlačítkem A střílíš (nebo restartuješ hru), tlačítkem B či zatřesením odpálíš nabitou EMP vlnu která zničí všechny blocky které jsou zrovna na obrazovce a stiskem A+B zobrazíš zbývající životy čímž na pár sekund zastavíš hru. Po skončení hry kdy ti dojdou životy se ukáže vaše skóre, hru znovu zapnete tlačítkem A. )
 </p>
 
-1
+
 ---
 
 ## Matyáš Sauer
@@ -282,7 +281,7 @@ Astro Defender je arkádová vesmírná střílečka pro BBC micro:bit, ve kter�
 🔗 https://github.com/Petr-Skarvan/skarvan.py
 
 
-1
+
 ---
 
 ## Tomáš Štěpán
@@ -312,8 +311,7 @@ Jde o retro arkádovou hru pro micro:bit, ve které ovládáš vesmírnou raketu
 ## Jáchym Viták
 🔗 https://github.com/Jachy47/Vitak2
 
-![Obrázek 1](https://github.com/Jachy47/Vitak2/blob/main/vesmir.png?raw=true)
 
-1-2
+
 ---
 
