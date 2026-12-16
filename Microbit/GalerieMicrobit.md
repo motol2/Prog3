@@ -211,7 +211,7 @@ Je to hra ve které se vyhýbáte světýlkům a získáváte skóre. Čím vět
 
 Hra začíná odpočtem *3, 2, 1* s úvodní melodií, po kterém hráč na spodním řádku tlačítky `A` a `B` chytá padající body a s rostoucím skóre se hra zrychluje a přidává další objekty s rozestupem. Za každý nechycený bod ztrácí život a bez vypisování skóre končí hru až po třetím minutí. Po třetí chybě zahraje smuteční melodii, ukáže lebku, spustí odpočet *3, 2, 1* a automaticky začne nové kolo.
 
-![Obrázek](./images/milacek/MarekM.gif)
+![Obrázek](../images/milacek/MarekM.gif)
 
 ---
 
