@@ -129,8 +129,11 @@ https://github.com/tomasfilip2009-ship-it/microbit
 ---
 
 ## Maksym Kravets
+<h3>Vánoční micro:bit</h3>
 🔗 https://github.com/Maomi0906/Kravets-Maksym
-
+🔗 https://github.com/maomi0906/microbit
+🔗 https://makecode.microbit.org/S93781-54345-17606-54311
+Program na startu zobrazí pozdrav, spustí melodii na pozadí a otevře menu. Po stisknutí tlačítek A+B přepne režim na sněhovou vločku a zobrazí zprávu VESELÉ VÁNOCE.
 ![Obrázek 1](images/kravets/obrazek1.png)
 ![Obrázek 2](images/kravets/obrázek1.png)
 
