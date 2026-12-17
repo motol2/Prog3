@@ -131,6 +131,8 @@ https://github.com/tomasfilip2009-ship-it/microbit
 ## Maksym Kravets
 🔗 https://github.com/Maomi0906/Kravets-Maksym
 
+🔗 https://makecode.microbit.org/S93781-54345-17606-54311
+
 ![Obrázek 1](images/kravets/obrazek1.png)
 ![Obrázek 2](images/kravets/obrázek1.png)
 
