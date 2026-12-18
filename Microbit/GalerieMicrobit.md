@@ -369,11 +369,10 @@ Astro Defender je arkádová vesmírná střílečka pro BBC micro:bit, ve kter�
 ---
 
 ## Petr Škarvan
-<h1>Micro Crossy Road</h1>
-🔗 https://github.com/Petr-Skarvan/skarvan.py
+# Micro Crossy Road
 🔗 https://github.com/Petr-Skarvan/microcrossyroad 🔗 https://makecode.microbit.org/S62421-06971-69688-97138
 
-Nekonečná arkádová hra inspirovaná Crossy Road, upravená pro LED displej 5×5. Hráč je jedna svítící LED a jeho úkolem je přejít silnici plnou pohybujících se vozidel. Hra má jen jeden život: jakmile do hráče narazí vozidlo, je konec.
+<p>Nekonečná arkádová hra inspirovaná Crossy Road, upravená pro LED displej 5×5. Hráč je jedna svítící LED a jeho úkolem je přejít silnici plnou pohybujících se vozidel. Hra má jen jeden život: jakmile do hráče narazí vozidlo, je konec.<p>
 ---
 
 ## Tomáš Štěpán
