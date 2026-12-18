@@ -135,8 +135,11 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 ---
 
 ## Michal Hron
+
+Program v micro:bitu se spustí po stisknutí tlačítka A. Nejprve na displeji zobrazí text „Hello!“, číslo 1 a ikonu, potom nastaví hlasitost na maximum (255) a přehraje první melodii podobnou Ódě na radost (tóny E, E, F, G, G, F, E, D, C, C, E, D, E, E, D, každý po jedné době). Následně ukáže číslo 2, počká jednu sekundu, zobrazí další ikonu a přehraje druhou, téměř stejnou melodii zakončenou tónem C (E, E, F, G, G, F, E, D, C, C, E, D, E, E, D, C). Nakonec zobrazí smajlíka, počká dvě sekundy a vypíše „End“.
 🔗 https://github.com/michal670/Hron---repozit-
 https://makecode.microbit.org/#editor
+
 
 ![Obrázek 1](images/hron/Obrázek1.png)
 
