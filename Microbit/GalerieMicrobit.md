@@ -175,7 +175,9 @@ https://makecode.microbit.org/S96395-44353-89962-47299
 
 ## Lukáš Jiránek
 🔗 https://github.com/MentysTV/Jir-nek-Luk-
+
 🔗 https://makecode.microbit.org/S50786-84570-27692-71700
+
 🔗 https://github.com/MentysTV/microbit_tetris
 
 
