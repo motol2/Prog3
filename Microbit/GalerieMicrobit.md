@@ -321,10 +321,18 @@ Projekt pro BBC micro:bit. Obsahuje 5 filmových a seriálových melodií, při�
 ---
 
 ## Antonín Povolný
-# Jump King
+### Jump King
 🔗 https://github.com/TondaPovolny/jump-king 🔗 https://makecode.microbit.org/S39473-64885-06373-29020
 
 Jump King je hra pro micro:bit, ve které běžíš a vyhýbáš se překážkám: tlačítkem A skáčeš přes překážky a tlačítkem B se krčíš pod létajícími. Hraje u toho cirkusová hudba Vjezd gladiátorů, která se s rostoucím skóre zrychluje. Za každou překonanou překážku dostaneš bod a po prohře se ti zobrazí výsledné skóre.
+
+| Ovládání | Akce | Hudba a zvuky |
+|---|---|---|
+| **Tlačítko A** | Skok přes pozemní překážku | Vjezd gladiátorů (Fučík) |
+| **Tlačítko B** | Krčení pod létající překážkou | Zrychluje se s rostoucím skóre |
+| **Start hry** | Automaticky po zapnutí | Úvodní melodie Entertainer |
+| **Prohra** | Konec hry a zobrazení skóre | Smutná melodie Wawawawaa |
+| **Tlačítko A po prohře** | Nová hra | Znovu úvodní melodie |
 
 ---
 
