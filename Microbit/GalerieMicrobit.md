@@ -60,20 +60,38 @@ https://makecode.microbit.org/S10345-79409-36899-91800
 
 Jednoduchý herní jukebox, který přehrává 10 upravených melodií z populárních videoher, zobrazuje jejich číslo i unikátní ikonu na LED matici a automaticky přechází na další skladbu.
 
+Mega Gaming Jukebox (BBC micro:bit – MakeCode JS)
+
+Jednoduchý herní jukebox, který přehrává 10 upravených melodií z populárních videoher, zobrazuje jejich číslo i unikátní ikonu na LED matici a automaticky přechází na další skladbu.
+
 Ovládání:
+
 Tlačítko A: Pauza / přehrávání (při pauze se zobrazí ikona spánku)
+
 Tlačítko B: Přeskočit na další skladbu
+
 Tlačítka A+B: Náhodný výběr jiné skladby
+
 Seznam skladeb:
+
 Sea of Thieves – We Shall Sail Together
+
 Minecraft – Sweden (C418)
+
 Cyberpunk 2077 – The Rebel Path
+
 Undertale – Megalovania
+
 DOOM – E1M1 (At Doom's Gate)
+
 Tetris – Korobeiniki
+
 Super Mario Bros – Main Theme
+
 The Legend of Zelda – Song of Storms
+
 Halo – Main Theme
+
 GTA: San Andreas – Main Theme
 1 
 ---
