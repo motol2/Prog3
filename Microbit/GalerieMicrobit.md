@@ -62,10 +62,13 @@ Tato hra je klasický Had (Snake) přizpůsobený pro 5×5 LED displej BBC micro
 ## Ondřej Borovička
 🔗 https://github.com/dedeczech/Borovicka
 
-https://github.com/dedeczech/Mix-ruzne
-https://makecode.microbit.org/S10648-04239-14921-35211
+🔗 https://github.com/dedeczech/Mix-ruzne
 
-1-2
+🔗 https://makecode.microbit.org/S10648-04239-14921-35211
+
+Microbit hraje 3 krátké melodie a písničky, které jsou spustitelné pomocí tlačítek A, B a A+B.
+
+
 ---
 
 ## Adam Brož
