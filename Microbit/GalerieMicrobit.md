@@ -59,6 +59,7 @@ Tato hra je klasický Had (Snake) přizpůsobený pro 5×5 LED displej BBC micro
 🔗 https://github.com/SkyGod934/Michael-Barunek
 
 https://github.com/SkyGod934/Microbit-sountracky
+
 https://makecode.microbit.org/S10345-79409-36899-91800
 
 Jednoduchý herní jukebox, který přehrává 10 upravených melodií z populárních videoher, zobrazuje jejich číslo i unikátní ikonu na LED matici a automaticky přechází na další skladbu.
