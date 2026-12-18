@@ -212,8 +212,8 @@ Při prohře ve hře se bod hráče zhruba během sekundy rozšíří se smutný
 
 ## Šimon Kreperát
 🔗 https://github.com/Simanski7/Kreperat
-https://simanski7.github.io/projekt/
-![Obrázek 1](images/kreperat/obrázek1.png)
+https://github.com/Simanski7/projekt
+https://makecode.microbit.org/_56DYmsKR4Vhv
 
 1
 ---
