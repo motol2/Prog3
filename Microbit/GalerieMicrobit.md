@@ -226,7 +226,7 @@ Vánoční program pro micro:bit. Program při startu zobrazí ikonu a text „V
 
 ## Šimon Kubala
 # Flappy bird, který dokáže hrát hudbu při hraní
-Tento projekt je upravená verze hry Flappy Bird pro micro:bit, která kromě ovládání ptáčka mezi překážkami přehrává melodii během hraní.
+Tento projekt je upravená verze hry Flappy Bird pro micro:bit, která kromě ovládání ptáčka mezi překážkami přehrává melodii během hraní, když je stisknuté horní tlačítko.
 Hudba dodává hře živější atmosféru a zvyšuje zážitek pro hráče.
 Spojení jednoduché mechaniky a zvukových efektů ukazuje, jak lze kreativně využít možnosti MakeCode a micro:bit.
 
