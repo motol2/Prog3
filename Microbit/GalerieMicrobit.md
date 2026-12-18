@@ -110,7 +110,7 @@ https://makecode.microbit.org/S62809-40196-89335-42531
 ---
 
 ## Tomáš Filip
-<h3>Survival Game</h3>0
+<h3>Survival Game</h3>
 
 🔗  https://makecode.microbit.org/S60943-37664-09885-20082
 
