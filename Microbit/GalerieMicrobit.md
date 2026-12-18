@@ -36,7 +36,7 @@ Pro inspiraci se koukněte na soubor <a href="https://makecode.microbit.org/S037
 [Sunkovský](#tomáš-sunkovský) ·
 [Škarvan](#petr-škarvan) ·
 [Štěpán](#tomáš-štěpán) ·
-[Viták](#já chym-viták) ·
+[Viták](#jáchym-viták) ·
 
 ---
 ## Evelina Andriienko
