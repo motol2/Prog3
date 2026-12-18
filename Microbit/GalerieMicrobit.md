@@ -154,7 +154,7 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 
 ## Šimon Kubala
 🔗 https://github.com/S-1man/ZacatkyPythonu---Kubala
-
+🔗 https://makecode.microbit.org/S67529-44518-29913-62522
 ![Obrázek 1](images/kubala/obrazek1.png)
 
 
