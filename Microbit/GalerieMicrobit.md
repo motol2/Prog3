@@ -185,9 +185,12 @@ https://makecode.microbit.org/#editor
 ---
 
 ## Maksym Kravets
-🔗 https://github.com/Maomi0906/Kravets-Maksym
 🔗 https://makecode.microbit.org/S93781-54345-17606-54311
+
+
 🔗 https://github.com/Maomi0906/microbit
+
+
 # micro:bit
 Program na začátku přehraje vánoční melodii s nápisem AHOJ a ukáže obličej v menu, který může měnit výrazy a spouštět akce podle interakcí:
 
@@ -202,6 +205,8 @@ Tlačítko B: spustí hada s náhodnými jablky ovládaného náklonem.
 Tlačítko A+B: ukáže sněhovou vločku, vánoční hudbu a přání VESELÉ VÁNOCE.
 
 Při prohře ve hře se bod hráče zhruba během sekundy rozšíří se smutným zvukem a program se vrátí zpět do menu.
+
+
 ![Obrázek 1](images/kravets/obrazek1.png)
 ![Obrázek 2](images/kravets/obrázek1.png)
 
