@@ -357,11 +357,9 @@ Jde o retro arkádovou hru pro micro:bit, ve které ovládáš vesmírnou raketu
 ---
 
 ## Tomáš Sunkovský
-<h3>Snake Game</h3>
-🔗 [https://github.com/TomyssCZ/Tomas-Sunkovsky](https://github.com/TomyssCZ/Tomas-Sunkovsky/blob/main/microbit-SnakeGame.hex)
+🔗 https://github.com/TomyssCZ/Tomas-Sunkovsky
 🔗 https://makecode.microbit.org/S24843-88164-38639-53871
-<p>
-Ovládání
+<p>Ovládání
 Náklon: Určuje směr hada (jemná citlivost).
 
 Tlačítko B (ve hře): Pauza (zobrazí ||), druhý stisk spustí rychlý odpočet 3-2-1 a pokračuje ve hře.
