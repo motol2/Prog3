@@ -387,7 +387,8 @@ Hra začíná odpočtem 3–2–1.
 
 Na pozadí tiše hraje arkádová smyčka, snězení běžného i bonusového jablka má vlastní výraznější pípnutí, stejně jako výhra a prohra.
 </p>
-![Obrázek 3](images/sunkovsky/obrazek3.png)
+
+![Obrázek 3](https://github.com/TomyssCZ/Tomas-Sunkovsky/blob/main/obrazek3.gif)
 
 ---
 
