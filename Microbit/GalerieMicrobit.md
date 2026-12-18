@@ -84,9 +84,11 @@ https://makecode.microbit.org/S10648-04239-14921-35211
 ---
 
 ## Tomáš Filip
+Survival Game
 🔗  https://makecode.microbit.org/S60943-37664-09885-20082
-https://github.com/tomasfilip2009-ship-it/microbit
+🔗  https://github.com/tomasfilip2009-ship-it/microbit
 
+Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodním řádku displeje pomocí tlačítek A a B, kterými se pohybuje doleva a doprava. Cílem hry je vyhýbat se padajícím překážkám a chytat bonusové body. Za každou úspěšně překonanou překážku získává hráč 1 bod a za chycený bonus 5 bodů. Pokud hráč překážku nechytí správně, ztrácí jeden život. Hra začíná se třemi životy. Každých 10 získaných bodů se zvýší úroveň hry, zrychlí se padání překážek a hra je náročnější. Během hry jsou přehrávány různé zvukové efekty podle jednotlivých akcí. Po ztrátě všech tří životů se zobrazí GAME OVER a dosažené skóre. Tlačítkem A+B lze kdykoliv spustit novou hru.
 ![Obrázek 1](images/filip/obrazek1.png)
 
 ---
