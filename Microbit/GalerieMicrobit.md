@@ -136,6 +136,7 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 
 ## Michal Hron
 🔗 https://github.com/michal670/Hron---repozit-
+https://makecode.microbit.org/#editor
 
 ![Obrázek 1](images/hron/Obrázek1.png)
 
