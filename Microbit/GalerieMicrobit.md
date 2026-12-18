@@ -14,7 +14,8 @@ Pro inspiraci se koukněte na soubor <a href="https://makecode.microbit.org/S037
 [Fenynets](#vitalii-fenynets) ·
 [Filip](#tomáš-filip) ·
 [Garčic](#vojtěch-garčic) ·
-[Horáček](#daniel-horáček) ·
+[Horáček](#daniel-horáček) · https://github.com/Dndskid/Horacek/blob/main/MicroBit%20Rickroll.hex 
+Zkompilovaný firmware ve formátu Intel HEX (MicroBit Rickroll.hex), který přehraje / zobrazí rickroll na mikrokontroléru (v názvu je micro:bit, ale v datech se objevují i řetězce z BLE/SoC stacku, např. src\..., takže to může být buď konkrétní build/port, nebo jen cizí/přibalený obraz).
 [Hron](#michal-hron) ·
 [Jandák](#tomáš-jandák) ·
 [Jiránek](#lukáš-jiránek) ·
