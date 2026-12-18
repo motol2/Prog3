@@ -381,14 +381,18 @@ Jde o retro arkádovou hru pro micro:bit, ve které ovládáš vesmírnou raketu
 ---
 
 ## Tomáš Sunkovský
+<h1>Snake Game</h1>
+
 🔗 https://github.com/TomyssCZ/Tomas-Sunkovsky
 🔗 https://makecode.microbit.org/S24843-88164-38639-53871
+
 <p>Ovládání
 Náklon: Určuje směr hada (jemná citlivost).
 
 Tlačítko B (ve hře): Pauza (zobrazí ||), druhý stisk spustí rychlý odpočet 3-2-1 a pokračuje ve hře.
 
 Tlačítko A / B (po hře): Okamžitý restart nové hry.
+
 
 Pravidla a cíl
 Cíl: Sbírat jablka a zaplnit všech 25 diod na displeji (výhra).
@@ -397,12 +401,14 @@ Průchod zdmi: Okraje displeje nezabíjejí – had vyjede ven a objeví se na o
 
 Prohra: Nastane jen tehdy, když narazíš sám do sebe.
 
+
 Co svítí na displeji
 Had: Hlava svítí naplno (255), tělo postupně slábne až ke špičce ocasu (65), takže vždy poznáš směr.
 
 Běžné jablko: Slabě svítící bod (12). Dává +1 bod, prodlouží hada o 1 článek a mírně hru zrychlí.
 
 Bonusové jablko: Poblikávající bod (45 / 8), který se objeví jednou za čas a po 6 vteřinách zmizí. Dává +3 body a neprodlouží hada.
+
 
 Zvuky a průběh
 Hra začíná odpočtem 3–2–1.
