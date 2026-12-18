@@ -312,7 +312,7 @@ Projekt pro BBC micro:bit. Obsahuje 5 filmových a seriálových melodií, při�
 ---
 
 ## Dominik Pavelka
-<h1>Vesmírný obránce (Space Defender)</h1>
+<h3>Vesmírný obránce (Space Defender)</h3>
 🔗 https://github.com/dominikpavelka1515/flashing-heart
 🔗 https://makecode.microbit.org/S31714-68916-86457-88448
 
