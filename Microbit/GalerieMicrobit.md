@@ -243,7 +243,7 @@ Hra začíná odpočtem *3, 2, 1* s úvodní melodií, po kterém hráč na spod
 
 ## Antonín Povolný
 # Jump King
-🔗 https://github.com/TondaPovolny/jump-king https://makecode.microbit.org/S39473-64885-06373-29020
+🔗 https://github.com/TondaPovolny/jump-king 🔗 https://makecode.microbit.org/S39473-64885-06373-29020
 
 Jump King je hra pro micro:bit, ve které běžíš a vyhýbáš se překážkám: tlačítkem A skáčeš přes překážky a tlačítkem B se krčíš pod létajícími. Hraje u toho cirkusová hudba Vjezd gladiátorů, která se s rostoucím skóre zrychluje. Za každou překonanou překážku dostaneš bod a po prohře se ti zobrazí výsledné skóre.
 
