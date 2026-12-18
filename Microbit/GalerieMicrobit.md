@@ -136,7 +136,7 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 ---
 
 ## Vojtěch Garčic
-🔗 https://github.com/JouJoumanCZ/skola
+🔗 [https://makecode.microbit.org/_U497ybLE8Pff](https://makecode.microbit.org/_U497ybLE8Pff)
 
 ![Obrázek 1](images/garcic/obrazek1.png)
 
