@@ -227,7 +227,7 @@ Spojení jednoduché mechaniky a zvukových efektů ukazuje, jak lze kreativně 
 
 🔗https://github.com/S-1man/flappybird_withmusic
 🔗 https://makecode.microbit.org/S67529-44518-29913-62522
-![Obrázek 1](images/kubala/Videoprojektkubala3.gif)
+![Obrázek 1](https://github.com/motol2/Prog3/blob/S-1man-patch-1/images/kubala/Videoprojektkubala3.gif)
 
 
 ---
