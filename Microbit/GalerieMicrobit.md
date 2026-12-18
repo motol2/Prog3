@@ -45,10 +45,11 @@ https://github.com/xandrevochk4
 ![Obrázek 1]( ... )
 
 ## Anastasiia Balanets
-🔗 https://gist.github.com/qqqwwwaaarr/8836721a765b9ab68eea0549dbb75a66
+Tato hra je klasický Had (Snake) přizpůsobený pro 5×5 LED displej BBC micro:bitu. Hráč ovládá stále se prodlužujícího hada a snaží se sníst co nejvíce blikajících bodů, aniž by narazil do okraje displeje nebo do vlastního těla. Tlačítko A otáčí hada o 90 stupňů doleva, tlačítko B doprava a současný stisk obou tlačítek hru pozastaví nebo znovu spustí. S každým snědeným bodem se had prodlužuje a jeho pohyb se postupně zrychluje. Cílem je nasbírat co nejvyšší skóre, překonat vlastní rekord a v ideálním případě zaplnit všech 25 políček obrazovky.
 
-![Obrázek 1](images/balanets/obrazek1.png)
-1-2
+🔗 https://gist.github.com/qqqwwwaaarr/8836721a765b9ab68eea0549dbb75a66](https://github.com/qqqwwwaaarr/microkod)
+🔗 https://makecode.microbit.org/_P96d7aDKVWbk
+
 ---
 
 ## Michael Bartuněk
