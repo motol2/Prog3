@@ -41,7 +41,10 @@ Zkompilovaný firmware ve formátu Intel HEX (MicroBit Rickroll.hex), který př
 
 ---
 ## Evelina Andriienko
-https://github.com/xandrevochk4
+https://github.com/xandrevochk4/cockroach/
+https://makecode.microbit.org/S45972-43490-57355-46661
+
+Tento projekt představuje jednoduchý simulátor tamagotchi pro desku BBC micro:bit, ve kterém se uživatel stará o virtuálního švába. Tlačítko A slouží k jeho nakrmení, tlačítko B k pohlazení a současným stiskem A+B ho můžete uspat, avšak při jiném pohybu se lekne. Jeho nálada a aktuální stavy se průběžně zobrazují prostřednictvím animací a ikon na 5×5 LED displeji. Projekt slouží jako praktická ukázka práce se vstupy, stavy a základní herní logikou na mikrokontroleru. **Prosím, dobře se o něj postarejte, potřebuje to.**
 
 ![Obrázek 1]( ... )
 
