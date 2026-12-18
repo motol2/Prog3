@@ -137,7 +137,27 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 
 ## Vojtěch Garčic
 🔗 [https://makecode.microbit.org/_U497ybLE8Pff](https://makecode.microbit.org/_U497ybLE8Pff)
+# micro:bit – Tiki Tiki Player
 
+Jednohlasý přehrávač melodie (*QMIIR – Tiki Tiki*, 9 taktů v G moll) pro **BBC micro:bit** napsaný v **Microsoft MakeCode Pythonu**. Přepis not včetně triol je řešen pomocí přesných poměrů délek a na micro:bitu V2 (i v simulátoru) využívá měkčí vlny (`SINE` a `TRIANGLE`) místo ostrého pískání základního `play_tone()`.
+
+## Ovládání
+* **Tlačítko A** – přepíná výšku a barvu zvuku (režimy `1–4`):
+  * `1`: G3–G4, `TRIANGLE` (výchozí)
+  * `2`: G4–G5, `SINE`
+  * `3`: G4–G5, `TRIANGLE`
+  * `4`: G2–G3, `TRIANGLE`
+* **Tlačítko B** – přepíná tempo (`80` / `100` / `120` / `140` BPM)
+* **Tlačítka A + B** – zastavení / opětovné spuštění přehrávání
+
+## Spuštění
+1. Otevři [makecode.microbit.org](https://makecode.microbit.org/) a vytvoř nový projekt.
+2. Přepni editor do režimu **Python** a vlož kód.
+3. Nahraj program do micro:bitu (pro starší verzi **V1** bez vestavěného repráčku nastav nahoře v kódu `POUZIT_SYNTH = False`).
+
+## Úpravy v kódu
+* `posun_pultonu` – chromatické doladění celé melodie po půltónech (`0` = původní G moll).
+* `music.set_volume(200)` – nastavení hlasitosti (0–255).
 ![Obrázek 1](images/garcic/obrazek1.png)
 
 ---
