@@ -273,12 +273,23 @@ Hra začíná odpočtem *3, 2, 1* s úvodní melodií, po kterém hráč na spod
 ---
 
 ## Pavel Kubát
-🔗 https://github.com/Piratesk1/Kubat
 
-![Obrázek 1](images/kubat/obrazek1.png)
-![Obrázek 2](images/kubat/obrázek2.png)
+<h1>Filmový přehrávač</h1>
 
+🔗  https://makecode.microbit.org/S21790-28783-31264-76451
+🔗  https://github.com/Piratesk1/Kubat/blob/main/melodie.py
 
+Projekt pro BBC micro:bit. Obsahuje 5 filmových a seriálových melodií, přičemž každá má vlastní 5×5 animaci z 12 obrazců (celkem 60 snímků).
+
+## Melodie s animací
+
+| Ovládání | Melodie | Animace |
+| --- | --- | --- |
+| **Tlačítko A** | Piráti z Karibiku | Lebka, zkřížené meče, loď, vlny, kotva, kompas, kormidlo, ostrov, křížek, truhla a diamant |
+| **Tlačítko B** | Indiana Jones | Klobouk, bič, zlatý idol, pochodeň, chrám, balvan, křížek, kompas, svatý grál a diamant |
+| **Tlačítka A + B** | Mission: Impossible | Zaměřovač, bomba, výbuch, lasery, kufřík, zámek, radar, brýle a vrtulník |
+| **Zatřesení** | Interstellar | Černá díra, Saturn, raketa, hvězdy, červí díra, přesýpací hodiny, galaxie, tesseract, přilba a morseovka |
+| **Dotyk loga** | Game of Thrones | Železný trůn, koruna, meč, štít, drak, dračí oheň, zlovlk, hrad, dračí vejce, vločka a pohár |
 ---
 
 ## Dominik Pavelka
