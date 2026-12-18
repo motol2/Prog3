@@ -224,9 +224,10 @@ https://makecode.microbit.org/_56DYmsKR4Vhv
 ## Karyna Kryvka
 https://github.com/moonlight-898/vanoce
 https://makecode.microbit.org/S44586-56803-09518-27960
+# Vánoční program pro micro:bit
 
+Při startu se zobrazí šťastná ikona, zahraje se krátká melodie a text „Vanoce!“. Tlačítko A zahraje část Jingle Bells a ukáže přání „Vesele Vanocе!“, tlačítko B jinou část melodie a text „Stastne a vesele!“. Současným stiskem A+B se přehraje celá melodie, obě přání a na konci se zobrazí srdíčko. Při náklonu doleva se objeví překvapená ikona a text „Ho Ho Ho!“.
 
-Vánoční program pro micro:bit. Program při startu zobrazí ikonu a text „Vanoce!“. Tlačítko A zahraje část melodie Jingle Bells a ukáže přání „Vesele Vanocе!“, tlačítko B jinou část melodie a text „Stastne a vesele!“. Současným stiskem obou tlačítek se přehraje celá melodie a obě přání. Při zatřesení se zobrazí text „Ho Ho Ho!“.
 ---
 
 ## Šimon Kubala
