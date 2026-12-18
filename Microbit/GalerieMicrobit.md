@@ -154,6 +154,9 @@ https://makecode.microbit.org/S44586-56803-09518-27960
 
 ## Šimon Kubala
 # Flappy bird, který dokáže hrát hudbu při hraní
+Tento projekt je upravená verze hry Flappy Bird pro micro:bit, která kromě ovládání ptáčka mezi překážkami přehrává melodii během hraní.
+Hudba dodává hře živější atmosféru a zvyšuje zážitek pro hráče.
+Spojení jednoduché mechaniky a zvukových efektů ukazuje, jak lze kreativně využít možnosti MakeCode a micro:bit.
 
 🔗https://github.com/S-1man/flappybird_withmusic
 🔗 https://makecode.microbit.org/S67529-44518-29913-62522
