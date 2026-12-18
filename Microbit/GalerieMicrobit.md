@@ -111,12 +111,13 @@ Microbit hraje 3 krátké melodie a písničky, které jsou spustitelné pomocí
 
 ## Adam Brož
 
-Tetris
+<h3>Tetris</h3>
 
 🔗 https://github.com/motol2/Prog3/blob/main/Microbit/microbit-Tetris%20(2).hex
-https://makecode.microbit.org/S62809-40196-89335-42531
 
-![Obrázek 1](https://brozovec.eu/video_test_gradiant.mp4)
+🔗 https://makecode.microbit.org/S62809-40196-89335-42531
+
+Klasický Tetris upravený pro LED displej 5×5. Tlačítky A a B posouváš padající kostky doleva a doprava, stiskem A+B je otáčíš a zatřesením je shodíš rovnou dolů. Plný řádek blikne a zmizí a za každý dostaneš bod. Každých 5 řádků přijde nová úroveň se šipkou nahoru, kostky začnou padat rychleji a zrychlí se i melodie Korobejniki, která hraje na pozadí. Dotykem loga vypneš hudbu a otočením micro:bitu displejem dolů hru pozastavíš. Po prohře se ukáže lebka a skóre jako rozsvícené tečky a spící smajlík čeká na novou hru přes A+B.
 
 
 ---
