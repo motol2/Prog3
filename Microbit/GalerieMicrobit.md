@@ -145,6 +145,7 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 ## Daniel Horáček
 🔗 [GitHub repozitář](https://github.com/Dndskid/Horacek)
 📦 [Firmware MicroBit Rickroll.hex](https://github.com/Dndskid/Horacek/blob/main/MicroBit%20Rickroll.hex)
+(https://makecode.microbit.org/_J0c2tKft28D5)
 
 Zkompilovaný firmware ve formátu Intel HEX (MicroBit Rickroll.hex), který přehraje / zobrazí rickroll na mikrokontroléru (v názvu je micro:bit, ale v datech se objevují i řetězce z BLE/SoC stacku, např. src..., takže to může být buď konkrétní build/port, nebo jen cizí/přibalený obraz).
 
