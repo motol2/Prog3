@@ -68,8 +68,11 @@ https://makecode.microbit.org/S10648-04239-14921-35211
 ---
 
 ## Adam Brož
-🔗 https://github.com/Brozovec/broz
-<https://brozovec.eu/video_test_gradiant.mp4>
+
+Tetris
+
+🔗 https://github.com/motol2/Prog3/blob/main/Microbit/microbit-Tetris%20(2).hex
+https://makecode.microbit.org/S62809-40196-89335-42531
 
 ![Obrázek 1](https://brozovec.eu/video_test_gradiant.mp4)
 
