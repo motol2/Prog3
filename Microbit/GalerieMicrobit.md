@@ -14,8 +14,7 @@ Pro inspiraci se koukněte na soubor <a href="https://makecode.microbit.org/S037
 [Fenynets](#vitalii-fenynets) ·
 [Filip](#tomáš-filip) ·
 [Garčic](#vojtěch-garčic) ·
-[Horáček](#daniel-horáček) · https://github.com/Dndskid/Horacek/blob/main/MicroBit%20Rickroll.hex 
-Zkompilovaný firmware ve formátu Intel HEX (MicroBit Rickroll.hex), který přehraje / zobrazí rickroll na mikrokontroléru (v názvu je micro:bit, ale v datech se objevují i řetězce z BLE/SoC stacku, např. src\..., takže to může být buď konkrétní build/port, nebo jen cizí/přibalený obraz).
+[Horáček](#daniel-horáček) ·
 [Hron](#michal-hron) ·
 [Jandák](#tomáš-jandák) ·
 [Jiránek](#lukáš-jiránek) ·
@@ -148,8 +147,8 @@ Hra začíná zobrazením nápisu START. Hráč ovládá svítící bod na spodn
 ---
 
 ## Daniel Horáček
-🔗 https://github.com/Dndskid/Horacek
-
+🔗 [https://github.com/Dndskid/Horacek](https://github.com/Dndskid/Horacek/blob/main/MicroBit%20Rickroll.hex)
+ Zkompilovaný firmware ve formátu Intel HEX (MicroBit Rickroll.hex), který přehraje / zobrazí rickroll na mikrokontroléru (v názvu je micro:bit, ale v datech se objevují i řetězce z BLE/SoC stacku, např. src..., takže to může být buď konkrétní build/port, nebo jen cizí/přibalený obraz). 
 ![Obrázek 1](images/horacek/obrazek1.png)
 
 ---
